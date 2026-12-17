@@ -1,4 +1,4 @@
-## Hackathon Context
+## Context
 This project focused on leveraging **Agentic AI** and **LLM APIs** to solve a concrete pain point in **university education**—bridging the real-time feedback gap between professors and students during live lectures.
 
 
