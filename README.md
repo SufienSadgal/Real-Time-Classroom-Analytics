@@ -1,5 +1,5 @@
 ## Hackathon Context
-This project was designed and built from scratch in **5 hours** during a hackathon organized by **Reply** and **BEST (Board of European Students of Technology)**. The challenge focused on leveraging **Agentic AI** and **LLM APIs** to solve a concrete pain point in **university education**—bridging the real-time feedback gap between professors and students during live lectures.
+This project focused on leveraging **Agentic AI** and **LLM APIs** to solve a concrete pain point in **university education**—bridging the real-time feedback gap between professors and students during live lectures.
 
 
 # LecturePulse — Real-Time Pedagogical Diagnostics
