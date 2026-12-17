@@ -9,7 +9,7 @@ This project focused on leveraging **Agentic AI** and **LLM APIs** to solve a co
 ## Workflow & App Preview
 
 ### 1. Live Lecture Capture & Transcription
-Records up to 60 seconds of a live explanation and converts speech into an editable transcript.
+Records a live explanation and converts speech into an editable transcript for students to pay attention to the lecture and adapt the notes later.
 ![Live Recording and Transcription](assets/recording.png)
 
 ### 2. Mid-Lecture Comprehension Check
